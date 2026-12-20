@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karina Assistant 💗</title>
+<style>
+body {
+  background: #171923;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 30px 15px;
+}
+.container {
+  max-width: 500px;
+  margin: auto;
+  background: #25283a;
+  padding: 25px;
+  border-radius: 20px;
+}
+h1 { color: #ff80bd; }
+input {
+  width: 90%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  margin: 15px 0;
+}
+button {
+  background: #ff69ad;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 12px;
+  font-size: 16px;
+}
+#answer { margin-top: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Karina Assistant 💗</h1>
+<p>Привет! Я Карина — твоя помощница!</p>
+<input id="question" placeholder="Напиши свой вопрос...">
+<br>
+<button onclick="reply()">Отправить</button>
+<div id="answer"></div>
+</div>
+<script>
+function reply() {
+  let q = document.getElementById("question").value;
+  document.getElementById("answer").innerText =
+    "Привет! 💗 Я Карина. Ты написал: " + q;
+}
+</script>
+</body>
+</html>
